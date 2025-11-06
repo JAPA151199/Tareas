@@ -1,0 +1,127 @@
+/* Tipografías */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@700&display=swap');
+
+:root {
+  font-family: 'Inter', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color: #2d0c57;
+  background-color: #f3e8ff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #f3e8ff;
+  color: #2d0c57;
+  font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: #4c1d95;
+  margin-bottom: 1rem;
+}
+
+a {
+  font-weight: 500;
+  color: #7c3aed;
+  text-decoration: none;
+}
+a:hover {
+  color: #6d28d9;
+}
+
+button {
+  background: linear-gradient(to right, #7c3aed, #a78bfa);
+  color: white;
+  border: none;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  font-family: 'Inter', sans-serif;
+}
+button:hover {
+  background: linear-gradient(to right, #6d28d9, #8b5cf6);
+}
+
+input {
+  border: 1px solid #d8b4fe;
+  border-radius: 6px;
+  padding: 8px;
+  width: 100%;
+  font-family: 'Inter', sans-serif;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 0 10px rgba(124, 58, 237, 0.1);
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ede9fe;
+}
+
+th {
+  background-color: #ede9fe;
+  font-family: 'Playfair Display', serif;
+  color: #4c1d95;
+}
+
+td {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Animación de entrada para el modal */
+.modal-fade-in {
+  animation: fadeInModal 0.4s ease-out forwards;
+}
+
+@keyframes fadeInModal {
+  0% {
+    opacity: 0;
+    transform: translate(-50%, -60%) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+/* Responsividad */
+@media (max-width: 600px) {
+  .modal-fade-in {
+    width: 90vw !important;
+    padding: 1.5rem !important;
+  }
+
+  table {
+    font-size: 0.9rem;
+  }
+
+  th, td {
+    padding: 8px;
+  }
+
+  button {
+    padding: 0.5em 1em;
+    font-size: 0.9em;
+  }
+}
